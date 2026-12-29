@@ -4,19 +4,31 @@
     <i>"Transformando lógica, curiosidade e experiências reais em projetos práticos — um código de cada vez."</i>
   </p>
 
-  <p>
-    <a href="https://www.linkedin.com/in/evaldo-filho-dev/" target="_blank">
-      <img src="./assets/icons/linkedin.png" alt="LinkedIn" height="54" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="mailto:evaldo.download@gmail.com">
-      <img src="./assets/icons/gmail.png" alt="Gmail" height="54" />
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://github.com/EvalldoTech?tab=repositories" target="_blank">
-      <img src="./assets/icons/projects.png" alt="Projetos" height="54" />
-    </a>
-  </p>
+  <table align="center">
+    <tr>
+      <td align="center">
+        <a href="https://www.linkedin.com/in/evaldo-filho-dev/" target="_blank">
+          <img src="./assets/icons/linkedin.png" alt="LinkedIn" height="54" />
+        </a>
+        <br />
+        <sub><b>LinkedIn</b></sub>
+      </td>
+      <td align="center">
+        <a href="mailto:evaldo.download@gmail.com">
+          <img src="./assets/icons/gmail.png" alt="Gmail" height="54" />
+        </a>
+        <br />
+        <sub><b>Gmail</b></sub>
+      </td>
+      <td align="center">
+        <a href="https://github.com/EvalldoTech?tab=repositories" target="_blank">
+          <img src="./assets/icons/projects.png" alt="Projetos" height="54" />
+        </a>
+        <br />
+        <sub><b>Projetos</b></sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -24,7 +36,7 @@
 ### 👨‍💻 Sobre mim
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, construindo minha base em **AI Builder & Full-Stack Web**.
-- 🎯 Objetivo: atuar como **Desenvolvedor FullStack** e explorar aplicações práticas com **IA Generativa**.
+- 🎯 Objetivo: atuar como **Desenvolvedor FullStack** e explorar aplicações práticas com **IA Generativa** e orquestração de agentes.
 - 🛠️ Aprendendo na prática através de desafios da **DIO**, protótipos web e jogos de lógica no navegador.
 - 💡 Trago na bagagem experiência com atendimento, liderança operacional e resolução de problemas sob pressão — agora aplicados à tecnologia.
 
