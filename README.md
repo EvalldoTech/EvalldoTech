@@ -48,12 +48,21 @@
   <img src="./assets/icons/css3.png" alt="CSS3" height="56" />
   <img src="./assets/icons/js.png" alt="JavaScript" height="56" />
   <img src="./assets/icons/python.png" alt="Python" height="56" />
+  <img src="./assets/icons/nodejs.png" alt="Node.js" height="56" />
+  <img src="./assets/icons/react.png" alt="React" height="56" />
+  <img src="./assets/icons/vscode.png" alt="VS Code" height="56" />
   <img src="./assets/icons/git.png" alt="Git" height="56" />
   <img src="./assets/icons/github.png" alt="GitHub" height="56" />
   <img src="./assets/icons/genai.png" alt="IA Generativa" height="56" />
 </p>
 
-#### 🤖 Trilha AI Builder
+#### 🤖 IAs no fluxo de trabalho
+<p align="left">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
+
+#### 🧠 Trilha AI Builder
 - **Formação Inteligência Artificial na Prática**
 - **Formação Inteligência Artificial Aplicada a Negócios**
 - **Formação Desenvolvimento de SaaS com IA e Claude Code**
