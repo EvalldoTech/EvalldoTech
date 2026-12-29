@@ -1,7 +1,5 @@
-<!-- BANNER DE CAPA (Quando você criar sua imagem, troque o link abaixo ou apague essa linha por enquanto) -->
 <div align="center">
-  <h1>Evaldo Pires Ferreira Filho</h1>
-  <h3>Estudante de ADS • Em transição para FullStack Web & IA Generativa</h3>
+  <img src="./Github%201.webp" alt="Evaldo Pires - AI Builder e Full-Stack Web" width="100%" />
   <p>
     <i>"Transformando lógica, curiosidade e experiências reais em projetos práticos — um código de cada vez."</i>
   </p>
@@ -24,7 +22,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, construindo minha base passo a passo.
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, construindo minha base em **AI Builder & Full-Stack Web**.
 - 🎯 Objetivo: atuar como **Desenvolvedor FullStack** e explorar aplicações práticas com **IA Generativa**.
 - 🛠️ Aprendendo na prática através de desafios da **DIO**, protótipos web e jogos de lógica no navegador.
 - 💡 Trago na bagagem experiência com atendimento, liderança operacional e resolução de problemas sob pressão — agora aplicados à tecnologia.
@@ -58,10 +56,6 @@
 ### 📊 Atividade no GitHub
 
 <div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=EvalldoTech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvalldoTech&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
+  <p>Gráfico de contribuições e commits recentes disponíveis na seção inferior do perfil.</p>
   <sub>Feito por <b>Evaldo Pires Ferreira Filho</b> • Em constante evolução 🚀</sub>
 </div>
