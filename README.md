@@ -4,16 +4,17 @@
     <i>"Transformando lógica, curiosidade e experiências reais em projetos práticos — um código de cada vez."</i>
   </p>
 
-  <!-- BADGES DE CONTATO E LINKS -->
   <p>
     <a href="https://www.linkedin.com/in/evaldo-filho-dev/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="./assets/icons/linkedin.png" alt="LinkedIn" height="54" />
     </a>
+    &nbsp;&nbsp;
     <a href="mailto:evaldo.download@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+      <img src="./assets/icons/gmail.png" alt="Gmail" height="54" />
     </a>
+    &nbsp;&nbsp;
     <a href="https://github.com/EvalldoTech?tab=repositories" target="_blank">
-      <img src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" />
+      <img src="./assets/icons/projects.png" alt="Projetos" height="54" />
     </a>
   </p>
 </div>
@@ -43,13 +44,20 @@
 ### 📚 Estudando e praticando agora
 
 <p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/IA_Generativa-412991?style=for-the-badge&logo=openai&logoColor=white" alt="IA Generativa" />
+  <img src="./assets/icons/html5.png" alt="HTML5" height="56" />
+  <img src="./assets/icons/css3.png" alt="CSS3" height="56" />
+  <img src="./assets/icons/js.png" alt="JavaScript" height="56" />
+  <img src="./assets/icons/python.png" alt="Python" height="56" />
+  <img src="./assets/icons/git.png" alt="Git" height="56" />
+  <img src="./assets/icons/github.png" alt="GitHub" height="56" />
+  <img src="./assets/icons/genai.png" alt="IA Generativa" height="56" />
 </p>
+
+#### 🤖 Trilha AI Builder
+- **Formação Inteligência Artificial na Prática**
+- **Formação Inteligência Artificial Aplicada a Negócios**
+- **Formação Desenvolvimento de SaaS com IA e Claude Code**
+- **Formação Avançada em Orquestração de Agentes de IA**
 
 ---
 
