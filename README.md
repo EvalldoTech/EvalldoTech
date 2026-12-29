@@ -58,8 +58,13 @@
 
 #### 🤖 IAs no fluxo de trabalho
 <p align="left">
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <a href="https://orca.dev/" target="_blank">
+    <img src="./assets/badges/orca.png" alt="Orca - Orquestração de Agentes" height="44" />
+  </a>
+  &nbsp;&nbsp;
+  <img src="./assets/badges/gemini.png" alt="Gemini" height="44" />
+  &nbsp;&nbsp;
+  <img src="./assets/badges/claude-code.png" alt="Claude Code" height="44" />
 </p>
 
 #### 🧠 Trilha AI Builder
